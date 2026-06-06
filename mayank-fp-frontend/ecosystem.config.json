@@ -1,0 +1,13 @@
+{
+  "apps": [
+    {
+      "name": "mayank-fp-frontend",
+      "script": "npx serve -s dist -l 5173",
+      "interpreter": "none",
+      "watch": false,
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "apps": [
+    {
+      "name": "mayank-fp-backend",
+      "script": ".venv/bin/python",
+      "args": "-m uvicorn main:app --host 0.0.0.0 --port 8000",
+      "watch": false,
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+    {
+      "name": "celery-worker-mayank-fp",
+      "script": ".venv/bin/celery",
+      "args": "-A celery_worker.celery worker --loglevel=info -Q email",
+      "watch": false,
+      "interpreter": "none",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  ]
+}
